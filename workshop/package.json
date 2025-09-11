@@ -1,7 +1,7 @@
 {
-  "name": "antora-workshop",
-  "description": "Antora Workshop",
-  "homepage": "https://user.github.io/antora-workshop",
+  "name": "ai-tools-workshop",
+  "description": "AI Tools Workshop",
+  "homepage": "https://cfchase.github.io/ai-tools-workshop",
   "dependencies": {
     "@antora/cli": "^3.1.4",
     "@antora/site-generator-default": "^3.1.4",
@@ -23,7 +23,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/you/antora-workshop.git"
+    "url": "git+https://github.com/cfchase/ai-tools-workshop.git"
   },
   "license": "Apache-2.0",
   "babel": {

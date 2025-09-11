@@ -1,0 +1,7 @@
+= OpenShift AI Workbench
+:!sectids:
+
+[id='rhoai-wb']
+[.text-center.strong]
+== OpenShift AI Workbench
+

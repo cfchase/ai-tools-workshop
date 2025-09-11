@@ -1,8 +1,9 @@
-= Antora Workshop
+= AI Tools Workshop
 :!sectids:
 
 [id='introduction']
 [.text-center.strong]
 == Introduction
 
-Welcome. 
+
+

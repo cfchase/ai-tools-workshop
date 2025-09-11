@@ -1,0 +1,7 @@
+= EmbeddedTool Calling
+:!sectids:
+
+[id='embedded']
+[.text-center.strong]
+== Embedded Tool Calling
+

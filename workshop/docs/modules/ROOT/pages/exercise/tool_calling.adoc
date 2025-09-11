@@ -1,0 +1,7 @@
+= Tool Calling
+:!sectids:
+
+[id='tool-calling']
+[.text-center.strong]
+== Tool Calling
+

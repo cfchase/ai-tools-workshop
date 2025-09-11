@@ -1,5 +1,5 @@
-name: antora-workshop
-title: Antora Workshop
+name: ai-tools-workshop
+title: AI Tools Workshop
 version: master
 nav:
   - modules/ROOT/nav.adoc

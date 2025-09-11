@@ -2,17 +2,16 @@
 
 * xref:overview/overview.adoc[Overview]
 
-* xref:setup/setup.adoc[Setup]
+* Setup 
+** xref:setup/overview.adoc[Setting Up]
+** xref:setup/rhoai_wb.adoc[OpenShift AI]
+** xref:setup/litemaas.adoc[LiteMaaS]
 
-* Section 1
-** xref:section-1/section-1-1.adoc[Section 1.1]
-** xref:section-1/section-1-2.adoc[Section 1.2]
+* Exercise
 
-* Section 2
-** xref:section-2/section-2-1.adoc[Section 2.1]
-** xref:section-2/section-2-2.adoc[Section 2.2]
+** xref:exercise/tool_calling.adoc[Tool Calling]
+** xref:exercise/tool_choice.adoc[Tool Choice]
+** xref:exercise/mcp.adoc[MCP]
+** xref:exercise/embedded.adoc[Embedded Tool Calling]
 
 * xref:conclusion/conclusion.adoc[Conclusion]
-
-
-

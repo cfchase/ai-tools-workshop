@@ -1,0 +1,7 @@
+= Tool Choice
+:!sectids:
+
+[id='tool-choice']
+[.text-center.strong]
+== Tool Choice
+

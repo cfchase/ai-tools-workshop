@@ -1,0 +1,7 @@
+= MCP
+:!sectids:
+
+[id='mcp']
+[.text-center.strong]
+== MCP
+
